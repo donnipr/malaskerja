@@ -1,0 +1,38 @@
+# MalasKerja - Git Ignore Rules
+
+# Logs and backups
+logs/
+*.log
+*.bak
+*.bak.json
+backups/
+
+# Temporary and simulation test outputs
+tmp/
+temp/
+.test-sandbox/
+test-results/
+
+# Local user environment overrides
+.env
+.env.local
+local-config.json
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python / uv local caches (if ever created during local testing)
+__pycache__/
+*.pyc
+.venv/
+
+# Node local caches
+node_modules/
+npm-debug.log*

@@ -1,0 +1,54 @@
+{
+  "mcpServers": {
+    "qgis": {
+      "command": "{{UV_PATH}}",
+      "args": [
+        "--directory",
+        "{{QGIS_MCP_SERVER_DIR}}",
+        "run",
+        "qgis_mcp_server.py"
+      ]
+    },
+    "excel": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "--yes",
+        "@negokaz/excel-mcp-server"
+      ],
+      "env": {
+        "EXCEL_MCP_PAGING_CELLS_LIMIT": "4000"
+      }
+    },
+    "powerpoint": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "--yes",
+        "@sbroenne/mcp-server-powerpoint@0.3.5"
+      ]
+    },
+    "excel-files": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "--yes",
+        "@modelcontextprotocol/server-filesystem",
+        "{{EXCEL_WORKSPACE_DIR}}"
+      ]
+    },
+    "powerpoint-files": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "--yes",
+        "@modelcontextprotocol/server-filesystem",
+        "{{POWERPOINT_WORKSPACE_DIR}}"
+      ]
+    }
+  }
+}
