@@ -57,10 +57,10 @@
 
 ### 1. Clone dari GitHub (Disarankan)
 
-Setelah repository dipublikasikan ke GitHub (ganti `<USERNAME_GITHUB>` dengan akun atau organisasi Anda):
+Setelah repository dipublikasikan ke GitHub (ganti `donnipr` dengan akun atau organisasi Anda):
 
 ```powershell
-git clone https://github.com/<USERNAME_GITHUB>/malaskerja.git
+git clone https://github.com/donnipr/malaskerja.git
 cd malaskerja
 ```
 
